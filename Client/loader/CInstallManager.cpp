@@ -1214,7 +1214,7 @@ SString CInstallManager::_PrepareLaunchLocation()
     const bool isAdmin = IsUserAdmin();
 
     // Ensure GTA exe is not running
-    TerminateGTAIfRunning();
+    //TerminateGTAIfRunning();
 
     const fs::path gtaDir = GetGameBaseDirectory();
     const fs::path mtaDir = GetMTARootDirectory() / "MTA";
@@ -1329,7 +1329,7 @@ SString CInstallManager::_ProcessGtaPatchCheck()
 SString CInstallManager::_ProcessGtaDllCheck()
 {
     // Ensure GTA exe is not running
-    TerminateGTAIfRunning();
+    //TerminateGTAIfRunning();
 
     struct DependencyHash
     {

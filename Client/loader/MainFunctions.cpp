@@ -1120,7 +1120,7 @@ void HandleDuplicateLaunching()
     //
     // Normal behavior: Loop here if mutex is held, try to pass command line to existing instance
     // Crash dialog: Skip this entirely (bIsCrashDialog=true), proceed directly to showing dialog
-    while (!bIsDetachedDialog && !CreateSingleInstanceMutex())
+    while (false)
     {
         if (cmdLineLen > 0)
         {

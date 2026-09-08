@@ -284,7 +284,7 @@ MTAEXPORT int DoWinMain(HINSTANCE hLauncherInstance, MAYBE_UNUSED HINSTANCE hPre
     MaybeShowCopySettingsDialog();
 
     // Make sure GTA is not running
-    HandleIfGTAIsAlreadyRunning();
+    //HandleIfGTAIsAlreadyRunning();
 
     // Maybe warn user if no anti-virus running
     CheckAntiVirusStatus();
